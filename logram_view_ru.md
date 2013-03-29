@@ -10,7 +10,7 @@
 * ![comp_eq](../raw/master/CCWPF/Images/ar_eq.png)равно/неравно
 * ![comp_gr](../raw/master/CCWPF/Images/ar_comp_gr.png)больше/меньше или равно
 * ![comp_le](../raw/master/CCWPF/Images/ar_comp_le.png)меньше/больше или равно
-* ![MathExpr](../raw/master/CCWPF/Images/ty_func.png)[вычисление выражений](Блок "Вычисление выражений")
+* ![MathExpr](../raw/master/CCWPF/Images/ty_func.png)[вычисление выражений](logram_ru_mathExpr)
 * ![switch](../raw/master/CCWPF/Images/ar_switch.png)выбор 1 из n
 * ![zBuffer](../raw/master/CCWPF/Images/ar_zbuffer.png)защёлка с отключаемым выходом
 * ![average](../raw/master/CCWPF/Images/ar_avr.png)накопительное среднее
@@ -27,4 +27,3 @@
 * ![execute](../raw/master/CCWPF/Images/fu_exec.png)выполнение консольных команд
 * ![pile](../raw/master/CCWPF/Images/ar_pile.png)экспорт в .csv файл
 * ![sun](../raw/master/CCWPF/Images/fu_sun.png)расчёт времени восхода/захода солнца
-
