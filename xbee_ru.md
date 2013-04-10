@@ -13,3 +13,5 @@
 * **NI - Node Identifier** Имя узла, должно быть уникальным в папке /dev/
 * **SM - Sleep Mode** = 0
 
+### Ссылки:
+[Upgrade Serie 2](ftp://ftp1.digi.com/support/documentation/upgradingfromznettozb.pdf)
