@@ -23,7 +23,8 @@
 * Delete=8,
 * Full=15
 
-например: <item name="var" value="520093697" saved="True" type="System.UInt32" />
+> item name="var" value="520093697" saved="True" type="System.UInt32"
+
 на папку /var даются права 0x1F000001
 
 1. группа с индексом 1 (Users) имеет полные права,
