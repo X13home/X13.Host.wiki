@@ -46,5 +46,3 @@ X13Engine.exe  - это написаное на C# .NET 4.0  приложени�
 ![plc_example](https://raw.github.com/X13home/x13home.github.com/master/ImgSrc/PLC_func.png)
 
 При изменении входных значений или параметров рассчитываются выходные значения.
-
-![Counter](http://s08.flagcounter.com/mini/Uatv/bg_FFFFFF/txt_000000/border_676D8F/flags_0)
