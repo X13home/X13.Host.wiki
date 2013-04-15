@@ -43,6 +43,6 @@ X13Engine.exe  - это написаное на C# .NET 4.0  приложени�
 ### PLC
 В репозитарии могут хранится вычисляемые функции, они содержат входы, выходы и необходимые параметры.
 
-![plc_example](https://raw.github.com/X13home/x13home.github.com/master/ImgSrc/PLC_func.png)
+![plc_example](https://raw.github.com/X13home/x13home.github.com/master/images/PLC_func.png)
 
 При изменении входных значений или параметров рассчитываются выходные значения.
