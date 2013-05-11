@@ -2,4 +2,4 @@
 * Репозитарий
 * Свойства
 
-![Counter](http://s08.flagcounter.com/mini/Uatv/bg_FFFFFF/txt_000000/border_676D8F/flags_0)
+![Counter](http://s08.flagcounter.com/mini/Uatv/bg_FFFFFF/txt_000000/border_FFFFFF/flags_0)
