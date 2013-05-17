@@ -27,5 +27,3 @@
 * ![execute](../raw/master/CCWPF/Images/fu_exec.png)выполнение консольных команд
 * ![pile](../raw/master/CCWPF/Images/ar_pile.png)экспорт в .csv файл
 * ![sun](../raw/master/CCWPF/Images/fu_sun.png)расчёт времени восхода/захода солнца
-
-![Counter](http://s08.flagcounter.com/mini/Uatv/bg_FFFFFF/txt_000000/border_FFFFFF/flags_0)
