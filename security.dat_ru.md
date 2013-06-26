@@ -23,7 +23,7 @@
 * Delete=8,
 * Full=15
 
-> item name="var" value="520093697" saved="True" type="System.UInt32"
+> item name="var" value="520093697" saved="True" type="System.Int64"
 
 на папку /var даются права 0x1F000001
 
