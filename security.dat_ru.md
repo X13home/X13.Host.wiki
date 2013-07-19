@@ -1,4 +1,4 @@
-**Расположение:** data\security.dat
+**Расположение:** /etc/Broker/security/
 
 файл состоит из следующих секций:
 * groups
