@@ -21,7 +21,8 @@
 * ![sum](../raw/master/CCWPF/Images/ar_sum.png)суммирование
 * ![breakerO](../raw/master/CCWPF/Images/ar_breaker.png)прерыватель
 * ![strFormat](../raw/master/CCWPF/Images/st_fmt.png)форматирование строк
-* ![pulse](../raw/master/CCWPF/Images/bi_impulse.png) одновибратор
+* ![pulse](../raw/Development/CCWPF/Images/bi_impulse.png) одновибратор
+* ![onOffDelay](../raw//Development/CCWPF/Images/bi_delay.png)[Линия задержки](logram_ru_onOffDelay)
 * ![sqPulse](../raw/master/CCWPF/Images/bi_oscillator.png)генератор
 * ![cosm](../raw/master/CCWPF/Images/fu_cosm.png)экспорт на cosm.com
 * ![execute](../raw/master/CCWPF/Images/fu_exec.png)выполнение консольных команд
