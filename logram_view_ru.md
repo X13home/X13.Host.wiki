@@ -11,6 +11,7 @@
 * ![comp_gr](../raw/master/CCWPF/Images/ar_comp_gr.png)больше/меньше или равно
 * ![comp_le](../raw/master/CCWPF/Images/ar_comp_le.png)меньше/больше или равно
 * ![MathExpr](../raw/master/CCWPF/Images/ty_func.png)[вычисление выражений](logram_ru_mathExpr)
+* ![pid](../raw/Development/CCWPF/Images/ar_pid.png)[ПИД регулятор](logram_ru_pid)
 * ![switch](../raw/master/CCWPF/Images/ar_switch.png)выбор 1 из n
 * ![zBuffer](../raw/master/CCWPF/Images/ar_zbuffer.png)защёлка с отключаемым выходом
 * ![average](../raw/master/CCWPF/Images/ar_avr.png)накопительное среднее
