@@ -32,4 +32,3 @@
 * ![cosm](../raw/master/CCWPF/Images/fu_cosm.png)экспорт на cosm.com
 * ![execute](../raw/master/CCWPF/Images/fu_exec.png)выполнение консольных команд
 * ![pile](../raw/master/CCWPF/Images/ar_pile.png)экспорт в .csv файл
-* ![sun](../raw/master/CCWPF/Images/fu_sun.png)расчёт времени восхода/захода солнца
