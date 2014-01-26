@@ -20,6 +20,10 @@
 * ![remainder](../raw/master/CCWPF/Images/ar_mod.png)остаток от деления
 * ![sub](../raw/master/CCWPF/Images/ar_sub.png)вычитание
 * ![sum](../raw/master/CCWPF/Images/ar_sum.png)суммирование
+* ![BAGetL](../raw/master/CCWPF/Images/fu_BAGetL.png)считать целое число из массива байт
+* ![BAGetS](../raw/master/CCWPF/Images/fu_BAGetS.png)считать строку из массива байт
+* ![BAInserL](../raw/master/CCWPF/Images/fu_BAInsertL.png)добавить целое число в массив байт
+* ![BAInsertS](../raw/master/CCWPF/Images/fu_BAInsertS.png)добавить строку в массив байт
 * ![breakerO](../raw/master/CCWPF/Images/ar_breaker.png)прерыватель
 * ![strFormat](../raw/master/CCWPF/Images/st_fmt.png)форматирование строк
 * ![pulse](../raw/Development/CCWPF/Images/bi_impulse.png) одновибратор
