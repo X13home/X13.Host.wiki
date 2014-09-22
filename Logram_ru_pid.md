@@ -1,5 +1,5 @@
 ### Пропорционально-интегрально-дифференциальный (ПИД) регулятор
-![pid](../raw/Development/CCWPF/Images/ar_pid.png)
+![pid](../raw/master/CCWPF/Images/ar_pid.png)
 
 ### Входы
 * PV(process value) - вход
