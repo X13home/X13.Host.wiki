@@ -1,4 +1,4 @@
-![not](https://raw.github.com/X13home/x13home.github.com/master/images/xbee_pic.png)
+![not](https://raw.github.com/X13home/x13home.github.io/master/images/xbee_pic.png)
 ## Конфигурация:
 ### XB24-ZB  ZIGBEE COORDINATOR API ver. 21A7
 * **ID - PAN ID** Идентификатор сети, например CAFE
