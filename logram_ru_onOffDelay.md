@@ -1,1 +1,1 @@
-![OnOffDelay image](../raw/master/images/OnOffDelayHelp.png)
+![OnOffDelay image](https://raw.github.com/X13home/x13home.github.io/master/images/OnOffDelayHelp.png)
