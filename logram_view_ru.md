@@ -11,7 +11,7 @@
 * ![comp_gr](../raw/master/CCWPF/Images/ar_comp_gr.png)больше/меньше или равно
 * ![comp_le](../raw/master/CCWPF/Images/ar_comp_le.png)меньше/больше или равно
 * ![MathExpr](../raw/master/CCWPF/Images/ty_func.png)[вычисление выражений](logram_ru_mathExpr)
-* ![pid](../raw/Development/CCWPF/Images/ar_pid.png)[ПИД регулятор](logram_ru_pid)
+* ![pid](../raw/master/CCWPF/Images/ar_pid.png)[ПИД регулятор](logram_ru_pid)
 * ![switch](../raw/master/CCWPF/Images/ar_switch.png)выбор 1 из n
 * ![zBuffer](../raw/master/CCWPF/Images/ar_zbuffer.png)защёлка с отключаемым выходом
 * ![average](../raw/master/CCWPF/Images/ar_avr.png)накопительное среднее
@@ -26,8 +26,8 @@
 * ![BAInsertS](../raw/master/CCWPF/Images/fu_BAInsertS.png)добавить строку в массив байт
 * ![breakerO](../raw/master/CCWPF/Images/ar_breaker.png)прерыватель
 * ![strFormat](../raw/master/CCWPF/Images/st_fmt.png)форматирование строк
-* ![pulse](../raw/Development/CCWPF/Images/bi_impulse.png) одновибратор
-* ![onOffDelay](../raw/Development/CCWPF/Images/bi_delay.png)[Линия задержки](logram_ru_onOffDelay)
+* ![pulse](../raw/master/CCWPF/Images/bi_impulse.png) одновибратор
+* ![onOffDelay](../raw/master/CCWPF/Images/bi_delay.png)[Линия задержки](logram_ru_onOffDelay)
 * ![sqPulse](../raw/master/CCWPF/Images/bi_oscillator.png)генератор
 * ![cosm](../raw/master/CCWPF/Images/fu_cosm.png)экспорт на cosm.com
 * ![execute](../raw/master/CCWPF/Images/fu_exec.png)выполнение консольных команд
